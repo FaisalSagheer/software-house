@@ -1,6 +1,6 @@
 "use client"
 import React, { useEffect, useRef, useState } from "react";
-import { NavItems, Socials } from "../constant";
+import { NavItems, Socials } from "../../constant";
 import { Github, Instagram, Linkedin, Youtube } from "lucide-react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
